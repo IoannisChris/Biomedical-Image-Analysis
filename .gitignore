@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environments
+.conda/
+env/
+
+# Data (Εδώ θα βάζουμε τις ιατρικές εικόνες)
+data/
+*.dicom
+*.nii.gz
+*.zip
